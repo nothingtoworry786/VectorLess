@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "text": "RAG stands for Retrieval Augmented Generation.",
+    "source": "intro",
+    "tags": ["rag", "ai"]
+  },
+  {
+    "id": 2,
+    "text": "BM25 is a ranking function used in search engines.",
+    "source": "search",
+    "tags": ["bm25", "retrieval"]
+  }
+]
