@@ -10,5 +10,53 @@
     "text": "BM25 is a ranking function used in search engines.",
     "source": "search",
     "tags": ["bm25", "retrieval"]
+  },
+  {
+    "id": 3,
+    "text": "Retrieval Augmented Generation combines retrieval with text generation.",
+    "source": "rag",
+    "tags": ["rag", "llm"]
+  },
+  {
+    "id": 4,
+    "text": "BM25 is widely used in information retrieval systems.",
+    "source": "search",
+    "tags": ["bm25", "ir"]
+  },
+  {
+    "id": 5,
+    "text": "Search engines rank documents using algorithms like BM25.",
+    "source": "search",
+    "tags": ["bm25", "ranking"]
+  },
+  {
+    "id": 6,
+    "text": "RAG systems retrieve relevant documents before generating answers.",
+    "source": "rag",
+    "tags": ["rag", "pipeline"]
+  },
+  {
+    "id": 7,
+    "text": "BM25 improves ranking by considering term frequency and document length.",
+    "source": "search",
+    "tags": ["bm25", "ranking"]
+  },
+  {
+    "id": 8,
+    "text": "Retrieval is a key component in search engines and RAG systems.",
+    "source": "ir",
+    "tags": ["retrieval", "rag"]
+  },
+  {
+    "id": 9,
+    "text": "Large language models use RAG to improve factual accuracy.",
+    "source": "ai",
+    "tags": ["rag", "llm"]
+  },
+  {
+    "id": 10,
+    "text": "BM25 calculates relevance scores using inverse document frequency.",
+    "source": "search",
+    "tags": ["bm25", "math"]
   }
 ]
