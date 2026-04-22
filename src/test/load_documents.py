@@ -1,7 +1,7 @@
 # -------- TEST 1: Load documents --------
-from src.ingestion.loader import Load_documents
+from src.ingestion.loader import load_documents
 
-docs = Load_documents('data/document.json')
+docs = load_documents('data/document.json')
 
 # Normalize text (ensure all are strings)
 for doc in docs:
@@ -14,7 +14,7 @@ for doc in docs:
     print(doc["text"])
 
 
-# -------- TEST 2: Chunking --------
+# -------- TEST 2: Chunking -------- 
 print("\ntest-2: chunking documents...\n")
 
 from src.processing.chunker import chunk_documents

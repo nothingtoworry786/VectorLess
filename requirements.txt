@@ -1,3 +1,7 @@
 rank_bm25
 groq  
 python-dotenv
+fastapi
+uvicorn
+pypdf 
+python-docx
